@@ -16,6 +16,14 @@ keytool
 
 [Bouncy Castle tests](https://github.com/bcgit/bc-java/tree/master/core/src/test/java/org/bouncycastle/crypto/test)
 
+[Bouncy Castle API](https://www.bouncycastle.org/docs/docs1.5on/index.html)
+
+[Bouncy Castle PKIX API](https://www.bouncycastle.org/docs/pkixdocs1.5on/index.html)
+
+[Bouncy Castle OpenPGP API](https://www.bouncycastle.org/docs/pgdocs1.5on/index.html)
+
+
+
 ##### Algorithm Names
 
 TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256

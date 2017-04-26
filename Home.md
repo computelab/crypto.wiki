@@ -1,8 +1,10 @@
 ### Java
 
-JCA (Java Cryptography Architecture)
+[JCA (Java Cryptography Architecture)](http://docs.oracle.com/javase/8/docs/technotes/guides/security/crypto/CryptoSpec.html)
 
 JSSE (Java Secure Socket Extensions)
+
+[Standard algorithm names](http://docs.oracle.com/javase/8/docs/technotes/guides/security/StandardNames.html)
 
 ### Tools
 

@@ -1,3 +1,10 @@
+### Basics
+
+* Random number generation
+* Hashing
+* Symmetric encryption
+* Asymmetric encryption
+
 ### Java
 
 [JCA (Java Cryptography Architecture)](http://docs.oracle.com/javase/8/docs/technotes/guides/security/crypto/CryptoSpec.html)
@@ -24,8 +31,6 @@ keytool
 
 [Bouncy Castle OpenPGP API](https://www.bouncycastle.org/docs/pgdocs1.5on/index.html)
 
-
-
 ##### Algorithm Names
 
 TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
@@ -39,3 +44,13 @@ TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
 ### Certificates
 
 Java certificate authority (or root certificate): jre/lib/security/cacerts
+
+### Applications
+
+* ID generation
+* HMAC response signing
+* Encryption at rest (one key per item)
+* Data upload with a special example of code publishing
+* SSL, TLS
+* JWT, JWS, JWE
+* OAuth

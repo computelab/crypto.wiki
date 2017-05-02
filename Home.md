@@ -50,7 +50,7 @@ Java certificate authority (or root certificate): jre/lib/security/cacerts
 ### Applications
 
 * ID generation
-* HMAC response signing
+* [S3 HMAC request signing](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html); you can similarly sign the response using HMAC.
 * Encryption at rest (one key per item)
 * Data upload with a special example of code publishing
 * SSL, TLS

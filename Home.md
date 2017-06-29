@@ -56,3 +56,4 @@ Java certificate authority (or root certificate): jre/lib/security/cacerts
 * SSL, TLS
 * JWT, JWS, JWE
 * OAuth
+* Data upload using JWE

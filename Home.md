@@ -43,6 +43,33 @@ TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
 * GCM: Cipher mode
 * SHA256: Hashing
 
+### Keys
+
+#### Interfaces
+
+1. [Key](https://docs.oracle.com/javase/8/docs/api/java/security/Key.html)
+
+* getAlgorithm(): String -- the name of the algorithm that uses this key
+* getEncoded(): byte[] -- for transmitting the key outside the JVM
+
+2. PBEKey
+
+Password-based encryption key.
+
+* getIterationCount(): int
+* getPassword(): char[] -- wipe out the char array after use
+* getSalt(): byte[]
+
+3. SecretKey
+
+4. PrivateKey, PublicKey
+
+Under which, there are DHPrivateKey, DHPublicKey, ECPrivateKey, ECPublicKey, RSAPrivateKey, RSAPublicKey, etc.
+
+5. Destroyable
+
+SecretKeySpec
+
 ### Certificates
 
 Java certificate authority (or root certificate): jre/lib/security/cacerts

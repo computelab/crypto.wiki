@@ -47,26 +47,30 @@ TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
 
 #### Interfaces
 
+0. [Destroyable](https://docs.oracle.com/javase/8/docs/api/javax/security/auth/Destroyable.html)
+
 1. [Key](https://docs.oracle.com/javase/8/docs/api/java/security/Key.html)
 
 * getAlgorithm(): String -- the name of the algorithm that uses this key
 * getEncoded(): byte[] -- for transmitting the key outside the JVM
 
-2. PBEKey
+2. [SecretKey](https://docs.oracle.com/javase/8/docs/api/javax/crypto/SecretKey.html)
 
-Password-based encryption key.
+"Group (and provide type safety for) all secret key interfaces."
+
+3. [PBEKey](https://docs.oracle.com/javase/8/docs/api/javax/crypto/interfaces/PBEKey.html)
+
+Password-based encryption key. Extends SecretKey and Destroyable.
 
 * getIterationCount(): int
 * getPassword(): char[] -- wipe out the char array after use
 * getSalt(): byte[]
 
-3. SecretKey
-
 4. PrivateKey, PublicKey
 
 Under which, there are DHPrivateKey, DHPublicKey, ECPrivateKey, ECPublicKey, RSAPrivateKey, RSAPublicKey, etc.
 
-5. Destroyable
+Extends SecretKey and Destroyable.
 
 SecretKeySpec
 

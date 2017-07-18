@@ -47,30 +47,49 @@ TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
 
 #### Interfaces
 
-0. [Destroyable](https://docs.oracle.com/javase/8/docs/api/javax/security/auth/Destroyable.html)
+    Key
+     |
+     |__ SecretKey: Group all secret key interfaces and provide type safety
+     |      |
+     |      |__ PBEKey: Password-based encryption key
+     |
+     |__ PrivateKey
+     |       |
+     |       |__ RSAPrivateKey
+     |       |
+     |       |__ ECPrivateKey
+     |       |
+     |       |__ DHPrivateKey
+     |
+     |__ PublicKey
+             |
+             |__ RSAPublicKey
+             |
+             |__ ECPublicKey
+             |
+             |__ DHPublicKey
+     
+     Destroyable
 
-1. [Key](https://docs.oracle.com/javase/8/docs/api/java/security/Key.html)
+##### [Key](https://docs.oracle.com/javase/8/docs/api/java/security/Key.html)
 
 * getAlgorithm(): String -- the name of the algorithm that uses this key
 * getEncoded(): byte[] -- for transmitting the key outside the JVM
 
-2. [SecretKey](https://docs.oracle.com/javase/8/docs/api/javax/crypto/SecretKey.html)
+##### [Destroyable](https://docs.oracle.com/javase/8/docs/api/javax/security/auth/Destroyable.html)
 
-"Group (and provide type safety for) all secret key interfaces."
+All the secret keys and private keys implement this interface. Call destroy() after the use of the key.
 
-3. [PBEKey](https://docs.oracle.com/javase/8/docs/api/javax/crypto/interfaces/PBEKey.html)
+* destroy(): void
+* isDestroyed(): boolean
 
-Password-based encryption key. Extends SecretKey and Destroyable.
+##### [PBEKey](https://docs.oracle.com/javase/8/docs/api/javax/crypto/interfaces/PBEKey.html)
 
 * getIterationCount(): int
 * getPassword(): char[] -- wipe out the char array after use
 * getSalt(): byte[]
 
-4. PrivateKey, PublicKey
-
-Under which, there are DHPrivateKey, DHPublicKey, ECPrivateKey, ECPublicKey, RSAPrivateKey, RSAPublicKey, etc.
-
-Extends SecretKey and Destroyable.
+#### Key specs
 
 SecretKeySpec
 

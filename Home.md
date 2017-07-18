@@ -75,7 +75,7 @@ TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
 
 * getAlgorithm(): String -- the name of the algorithm that uses this key
 * getEncoded(): byte[] -- for transmitting the key outside the JVM
-* getFormat(): String -- the encoding format, e.g. "X.509"
+* getFormat(): String -- the encoding format, e.g. "X.509" for RSA public key
 
 ##### [Destroyable](https://docs.oracle.com/javase/8/docs/api/javax/security/auth/Destroyable.html)
 

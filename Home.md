@@ -13,7 +13,7 @@ JSSE (Java Secure Socket Extensions)
 
 [Standard algorithm names](http://docs.oracle.com/javase/8/docs/technotes/guides/security/StandardNames.html)
 
-[The Java Tutorials -- Security Features](http://docs.oracle.com/javase/tutorial/security/TOC.html)
+[The Java Tutorials -- Security Features in Java SE](http://docs.oracle.com/javase/tutorial/security/TOC.html)
 
 ### Tools
 

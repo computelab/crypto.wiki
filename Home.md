@@ -65,7 +65,7 @@ To save the key, use `Key.getEncoded(): byte[]`. If needed, base64 encode the by
 
 To load the key, use the [KeySpec](https://docs.oracle.com/javase/8/docs/api/java/security/spec/KeySpec.html) types. Depending on the type of the key,
 
-* `SecretKeySpec(key: byte[], algorithm: String)` where `algorithm` can be looked up in [Standard Names](https://docs.oracle.com/javase/8/docs/technotes/guides/security/StandardNames.html) 
+* `SecretKeySpec(key: byte[], algorithm: String)` where `algorithm` can be looked up in [Standard Names](https://docs.oracle.com/javase/8/docs/technotes/guides/security/StandardNames.html). `SecretKeySpec` implements `Key` thus can be used directly as a key.
 *
 
 #### Key specs

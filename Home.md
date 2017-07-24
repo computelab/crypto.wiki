@@ -90,6 +90,19 @@ All the secret keys and private keys implement this interface. Call destroy() af
 * getPassword(): char[] -- wipe out the char array after use
 * getSalt(): byte[]
 
+#### Generating keys
+
+(To be written)
+
+#### Writing and reading keys
+
+To save the key, use `Key.getEncoded(): byte[]`. If needed, base64 encode the bytes.
+
+To load the key, use the `KeySpec` types. Depending on the type of the key,
+
+* `SecretKeySpec(byte[], String)`
+*
+
 #### Key specs
 
 SecretKeySpec
